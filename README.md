@@ -1,100 +1,187 @@
 # 🚗 DriveEase – Smart Car & Bike Rental Platform
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=DriveEase&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Your%20Journey%2C%20Your%20Wheels&descAlignY=55&descSize=20](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=200\&section=header\&text=DriveEase\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Your%20Journey%2C%20Your%20Wheels\&descAlignY=55\&descSize=20)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=DriveEase&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Your%20Journey%2C%20Your%20Wheels&descAlignY=58&descSize=22" width="100%" />
 
-\<a href="[https://driveease-j21p.onrender.com/](https://driveease-j21p.onrender.com/)">   \<img src="[https://img.shields.io/badge/🌐\_LIVE_DEMO-Visit_DriveEase-00C853?style=for-the-badge](https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_DriveEase-00C853?style=for-the-badge)" /> \</a> \<a href="[https://github.com/SHAIKCHINNAJANU/DRIVEEASE](https://github.com/SHAIKCHINNAJANU/DRIVEEASE)">   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" /> \</a>
+<br/>
 
-\<br/>
+<a href="https://driveease-j21p.onrender.com/">
+<img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_DriveEase-00C853?style=for-the-badge" />
+</a>
+<a href="https://github.com/SHAIKCHINNAJANU/DRIVEEASE">
+<img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" />
+</a>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Smart+Car+%26+Bike+Rental+Platform;Powered+by+Java+%26+Spring+Boot;AI+Powered+Travel+Assistance;Live+GPS+Tracking+%7C+Smart+Bookings;Your+Journey%2C+Your+Wheels](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&pause=1000\&color=00C853\&center=true\&vCenter=true\&width=700\&lines=Smart+Car+%26+Bike+Rental+Platform;Powered+by+Java+%26+Spring+Boot;AI+Powered+Travel+Assistance;Live+GPS+Tracking+%7C+Smart+Bookings;Your+Journey%2C+Your+Wheels)!" alt="Typing SVG" />
+<br/><br/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00C853&center=true&vCenter=true&width=750&lines=Smart+Car+%26+Bike+Rental+Platform;Powered+by+Java+%26+Spring+Boot;AI+Powered+Travel+Assistant;Smart+Bookings+%7C+GPS+Tracking;Your+Journey%2C+Your+Wheels!" alt="Typing Animation" />
 
+<br/><br/>
 
+![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven)
+![H2](https://img.shields.io/badge/Database-H2-blue?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Render](https://img.shields.io/badge/Deployed-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=SHAIKCHINNAJANU&repo=DRIVEEASE&color=00C853&style=flat-square&label=PROJECT+VIEWS" />
 
-
-
-\
-
-
-\</div>
+</div>
 
 ---
 
-## 🌟 About DriveEase
+## 📌 Table of Contents
 
-**DriveEase** is a full-stack car and bike rental management platform developed using Java and Spring Boot. It provides a convenient digital solution for customers to explore vehicles, compare rental prices, make bookings, complete simulated payments, and monitor their trips.
+- [🌟 About the Project](#-about-the-project)
+- [🎯 Project Objectives](#-project-objectives)
+- [✨ Key Features](#-key-features)
+- [🧰 Technology Stack](#-technology-stack)
+- [🏗️ System Architecture](#️-system-architecture)
+- [🔄 Booking Workflow](#-booking-workflow)
+- [📂 Project Structure](#-project-structure)
+- [⚙️ Installation & Setup](#️-installation--setup)
+- [🔑 Demo Credentials](#-demo-credentials)
+- [💳 Payment Testing](#-payment-testing)
+- [🔗 API Endpoints](#-api-endpoints)
+- [🤖 AI Integration](#-ai-integration)
+- [🛡️ Security](#️-security)
+- [📸 Screenshots](#-screenshots)
+- [🚀 Future Enhancements](#-future-enhancements)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [👨‍💻 Developer](#-developer)
 
-The platform combines smart booking management, transparent pricing, AI-powered travel assistance, OTP-based pickup verification, live GPS tracking, and emergency support in one application.
+---
 
-Whether someone needs a car for a family trip or a bike for daily commuting, DriveEase makes vehicle rental simple, secure, and convenient.
+## 🌟 About the Project
 
-### 🎯 Project Vision
+**DriveEase** is a full-stack Car and Bike Rental Management System developed using Java and Spring Boot.
 
-To create a smart, user-friendly, and technology-driven vehicle rental ecosystem that improves the rental experience through automation, intelligent assistance, and real-time trip monitoring.
+It is designed to make vehicle rentals convenient, transparent and user-friendly by bringing vehicle discovery, booking, pricing, payments, trip monitoring and emergency assistance into one platform.
 
-\<div align="center">
+Users can explore available cars and bikes, compare rental prices, select insurance plans, book vehicles, complete checkout and monitor their trips through an interactive tracking interface.
 
-### 🚀 Explore DriveEase
+The platform also provides an AI-powered travel assistant that understands English and common Telugu words to help customers find suitable vehicles and calculate rental quotations.
 
-[🌐 Live Website](https://driveease-j21p.onrender.com/) • [💻 Source Code](https://github.com/SHAIKCHINNAJANU/DRIVEEASE)
+### 🌐 Live Application
 
-\</div>
+<div align="center">
+
+<a href="https://driveease-j21p.onrender.com/">
+<img src="https://img.shields.io/badge/OPEN_DRIVEEASE-Launch_Live_Application-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+**Experience smarter vehicle rentals with DriveEase!**
+
+</div>
+
+---
+
+## 🎯 Project Objectives
+
+- Develop a complete online car and bike rental platform.
+- Simplify vehicle discovery and reservation.
+- Provide transparent rental price calculations.
+- Implement secure customer authentication.
+- Introduce OTP-based vehicle pickup verification.
+- Provide GPS-based trip tracking simulation.
+- Integrate emergency assistance functionality.
+- Develop an AI assistant for customer support.
+- Provide an administrative dashboard for rental management.
 
 ---
 
 ## ✨ Key Features
 
-### 🚘 1. Smart Vehicle Rental
+### 🚘 1. Vehicle Rental Management
 
-- Explore a fleet of 10 cars and 10 bikes.
-- Search and filter vehicles based on category, fuel, transmission, seats, and price.
-- Check vehicle availability for selected dates.
-- View vehicle details and rental pricing.
+- Fleet of 20 vehicles:
+  - 10 Cars.
+  - 10 Bikes and scooters.
+- Browse and search vehicles.
+- Filter by vehicle type, category, fuel, transmission, seats and price.
+- Check availability for selected dates.
+- View vehicle specifications and rental prices.
+- Sort available vehicles.
 
-### 💰 2. Dynamic Pricing System
+### 💰 2. Smart Pricing Engine
 
 - Hourly and daily rental calculations.
-- Weekend pricing adjustments.
+- Weekend surcharge of 10%.
 - Long-duration rental discounts.
-- Insurance and security deposit calculations.
-- Additional services and optional add-ons.
+- Insurance cost calculation.
+- Security deposit calculation.
+- Professional driver charges.
+- Additional vehicle services.
+- One-way rental fee.
 - Coupon code validation.
 - Automatic 18% GST calculation.
-- Transparent price breakdown before checkout.
+- Complete rental price breakdown.
 
-### 🛡️ 3. Insurance & Safety
+**Supported coupon codes:**
 
-- Basic insurance.
-- Standard insurance.
-- Premium Zero-Dep insurance.
-- Professional driver selection.
-- Emergency contact information.
+| Coupon | Offer |
+|---|---|
+| `FIRST20` | First booking offer |
+| `WEEKEND10` | Weekend offer |
+| `BIKE15` | Bike rental offer |
+| `EV25` | Electric vehicle offer |
+| `LONGDRIVE` | Long-duration rental offer |
 
-### 📅 4. Smart Booking Management
+### 🛡️ 3. Insurance Management
+
+Three insurance options are available:
+
+- Basic Insurance.
+- Standard Insurance.
+- Premium Zero-Dep Insurance.
+
+Features include:
+
+- Damage liability information.
+- Insurance-based deposit calculation.
+- Insurance selection during checkout.
+
+### 📅 4. Booking Management
 
 - Easy vehicle reservation.
-- Four-step checkout process.
+- Four-step checkout.
 - Customer KYC information.
-- Driving licence and emergency contact details.
-- Booking confirmation and cancellation.
-- Booking status management.
-- Automatic expiration of unpaid reservations.
+- Driving licence details.
+- Emergency contact information.
+- Booking confirmation.
+- Booking cancellation.
+- Refund policy calculation.
+- Automatic expiration of unpaid bookings after 30 minutes.
+- Booking history and status management.
+- Printable tax invoices.
+- Customer ratings and reviews.
+- Loyalty points.
 
-### 💳 5. Multiple Payment Options
+### 💳 5. Payment Management
 
-- UPI payments.
-- Debit and credit cards.
+Supported payment methods:
+
+- UPI.
+- Debit cards.
+- Credit cards.
 - Net banking.
 - Digital wallets.
 - Pay at pickup.
-- Saved payment methods using masked details and tokens.
 
-> Note: The current payment gateway is simulated. No real financial transactions are processed.
+Additional functionality:
+
+- Card number validation using Luhn algorithm.
+- Card brand detection.
+- Expiry and CVV validation.
+- Saved payment methods.
+- Tokenized payment method details.
+- Payment records and refunds.
+
+<sub>Note: Payments are simulated. No real financial transactions are processed.</sub>
 
 ### 🔐 6. OTP-Based Pickup Verification
 
@@ -102,62 +189,134 @@ To create a smart, user-friendly, and technology-driven vehicle rental ecosystem
 - OTP verification before starting a trip.
 - Helps prevent unauthorized vehicle pickup.
 
-### 📍 7. Live GPS Trip Tracking
+### 📍 7. GPS Trip Tracking
 
-- Interactive tracking map.
+- Interactive Leaflet tracking map.
+- OpenStreetMap integration.
 - Vehicle location simulation.
-- Trip route visualization.
-- Live speed and ETA information.
-- Distance and free-kilometre tracking.
+- Planned route visualization.
+- Live speed information.
+- ETA calculation.
+- Distance tracking.
+- Free-kilometre usage tracking.
 - Overspeed notifications.
-- Shareable trip tracking link for family members.
+- Shareable tracking links for family members.
+
+**Overspeed alert thresholds:**
+- Cars: Above 90 km/h.
+- Bikes: Above 70 km/h.
 
 ### 🚨 8. SOS & Emergency Assistance
 
-- SOS emergency alerts.
+Emergency options include:
+
+- SOS alerts.
 - Accident reporting.
-- Medical assistance requests.
+- Medical assistance.
 - Vehicle breakdown alerts.
-- Roadside support.
-- Live location sharing with the admin team.
+- Customer support requests.
+- Live location sharing.
+- Admin emergency alert management.
+
+Emergency numbers displayed in the application:
+
+- 112 – Emergency.
+- 108 – Ambulance.
+- 100 – Police.
 
 ### 🤖 9. AI-Powered Travel Assistant
 
-- Built-in offline intelligent assistant.
-- Understands English and common Telugu words.
-- Recommends vehicles based on user requirements.
-- Helps calculate rental quotations.
-- Answers booking and policy-related questions.
-- Optional Claude AI integration through an API key.
+DriveEase includes an intelligent assistant available through the website.
+
+**Offline AI Engine:**
+- Understands English.
+- Understands common Telugu words.
+- Detects user requirements.
+- Extracts budget and rental duration.
+- Understands passenger requirements.
+- Recommends suitable vehicles.
+- Calculates rental quotations.
+- Checks booking information.
+- Explains rental policies.
+- Provides emergency-related guidance.
+
+**Optional Claude AI Integration:**
+
+- Anthropic Claude API integration.
+- More advanced natural-language responses.
+- Telugu and multilingual assistance.
+- Uses live fleet, pricing and policy information.
+- Falls back to the offline AI engine if the external AI service is unavailable.
 
 ### 🛠️ 10. Admin Dashboard
 
-- Booking management.
+The admin console provides centralized rental management.
+
+**Dashboard Overview**
+- Net revenue.
+- Total bookings.
+- Live trips.
+- Fleet utilization.
+- Open emergency alerts.
+- Revenue charts.
+- Booking status charts.
+- Cars versus bikes analytics.
+- Insurance analytics.
+
+**Booking Management**
+- Search bookings.
+- Update booking status.
+- Assign drivers.
+- View customer information.
+
+**Fleet Management**
+- Manage vehicles.
+- Update rental prices.
+- Add vehicles.
+- Mark vehicles for maintenance.
+- Monitor live fleet locations.
+
+**Emergency Management**
+- View SOS alerts.
+- View accident reports.
+- View overspeed alerts.
+- Acknowledge and resolve alerts.
+
+**Additional Management**
 - Customer management.
 - Driver management.
-- Vehicle fleet management.
-- Revenue overview and analytics.
-- Live fleet tracking.
-- Emergency alerts management.
-- Payment and refund records.
-- Vehicle pricing and maintenance management.
+- Payment ledger.
+- Refund records.
 
 ---
 
 ## 🧰 Technology Stack
 
-| Layer            | Technologies                            |
-| ---------------- | --------------------------------------- |
-| Backend          | Java 17, Spring Boot 3.5                |
-| Frontend         | HTML5, CSS3, JavaScript                 |
-| Database         | H2 Database                             |
-| ORM              | Spring Data JPA, Hibernate              |
-| Build Tool       | Apache Maven                            |
-| AI Integration   | Built-in NLP Engine, Optional Claude AI |
-| Maps             | Leaflet, OpenStreetMap                  |
-| Charts           | Chart.js                                |
-| Deployment       | Render                                  |
-| Containerization | Docker                                  |
+<div align="center">
+
+| Category | Technology |
+|---|---|
+| Backend | Java 17 |
+| Framework | Spring Boot 3.5 |
+| Database | H2 Database |
+| ORM | Spring Data JPA, Hibernate |
+| Frontend | HTML5, CSS3, JavaScript |
+| Build Tool | Apache Maven |
+| AI | Built-in NLP Engine, Claude AI |
+| Maps | Leaflet, OpenStreetMap |
+| Charts | Chart.js |
+| Deployment | Render |
+| Containerization | Docker |
+
+</div>
+
+### 🛠️ Technologies & Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,maven,html,css,js,git,github,docker" />
+
+</div>
 
 ---
 
@@ -165,7 +324,8 @@ To create a smart, user-friendly, and technology-driven vehicle rental ecosystem
 
 ```mermaid
 flowchart TD
-    A["👤 Customer / Admin"] --> B["🌐 Frontend"]
+    A["👤 Customer / Admin"] --> B["🌐 Frontend Interface"]
+
     B --> C["⚙️ Spring Boot Backend"]
 
     C --> D["🔐 Authentication"]
@@ -183,19 +343,42 @@ flowchart TD
     I --> K
     J --> K
 
-    H --> L["🧠 Offline AI / Optional Claude"]
+    H --> L["Offline AI / Optional Claude"]
+
     C --> M["🛠️ Admin Dashboard"]
 ```
 
-### 🔄 Booking Lifecycle
+### 🔄 Booking Workflow
 
 ```mermaid
-flowchart LR
-    A["Pending Payment"] --> B["Confirmed"]
-    B --> C["Ongoing Trip"]
-    C --> D["Completed"]
-    A --> E["Cancelled"]
-    B --> E
+flowchart TD
+    A["Start"] --> B["Browse Vehicles"]
+    B --> C["Select Car or Bike"]
+    C --> D["Check Availability"]
+    D --> E["Calculate Rental Price"]
+    E --> F["Select Insurance & Add-ons"]
+    F --> G["Enter Customer Details"]
+    G --> H["Complete Payment"]
+    H --> I["Booking Confirmation"]
+    I --> J["Verify Pickup OTP"]
+    J --> K["Start Trip"]
+    K --> L["Track Vehicle"]
+    L --> M["End Trip"]
+    M --> N["Complete Booking"]
+```
+
+### 📊 Booking Status Lifecycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> PENDING_PAYMENT
+    PENDING_PAYMENT --> CONFIRMED
+    PENDING_PAYMENT --> CANCELLED
+    CONFIRMED --> ONGOING
+    CONFIRMED --> CANCELLED
+    ONGOING --> COMPLETED
+    COMPLETED --> [*]
+    CANCELLED --> [*]
 ```
 
 ---
@@ -207,28 +390,57 @@ DRIVEEASE/
 │
 ├── src/
 │   ├── main/
-│   │   ├── java/com/driveease/
-│   │   │   ├── DriveEaseApplication.java
-│   │   │   │
-│   │   │   ├── model/
-│   │   │   ├── repository/
-│   │   │   ├── service/
-│   │   │   ├── ai/
-│   │   │   ├── web/
-│   │   │   ├── dto/
-│   │   │   └── config/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── driveease/
+│   │   │           │
+│   │   │           ├── DriveEaseApplication.java
+│   │   │           │
+│   │   │           ├── model/
+│   │   │           │   └── Entity classes and enums
+│   │   │           │
+│   │   │           ├── repository/
+│   │   │           │   └── JPA repositories
+│   │   │           │
+│   │   │           ├── service/
+│   │   │           │   └── Business logic services
+│   │   │           │
+│   │   │           ├── ai/
+│   │   │           │   └── AI assistant components
+│   │   │           │
+│   │   │           ├── web/
+│   │   │           │   └── REST controllers
+│   │   │           │
+│   │   │           ├── dto/
+│   │   │           │   └── Request and response objects
+│   │   │           │
+│   │   │           └── config/
+│   │   │               └── Application configuration
 │   │   │
 │   │   └── resources/
 │   │       ├── application.properties
 │   │       └── static/
+│   │           ├── index.html
+│   │           ├── vehicles.html
+│   │           ├── vehicle.html
+│   │           ├── checkout.html
+│   │           ├── dashboard.html
+│   │           ├── track.html
+│   │           ├── invoice.html
+│   │           └── admin.html
 │   │
 │   └── test/
 │
+├── data/
+│   └── H2 Database files
+│
 ├── Dockerfile
-├── pom.xml
+├── .dockerignore
 ├── .gitignore
+├── pom.xml
 ├── run.cmd
 ├── run.ps1
+├── push-to-github.cmd
 └── README.md
 ```
 
@@ -236,18 +448,18 @@ DRIVEEASE/
 
 ## ⚙️ Installation & Setup
 
-Follow these steps to run DriveEase locally.
+Follow these steps to run DriveEase on your local machine.
 
 ### 1. Prerequisites
 
-Make sure you have installed:
+Install the following:
 
 - Java JDK 17 or above.
 - IntelliJ IDEA / Eclipse / VS Code.
 - Git (optional).
-- Internet connection for the first dependency download.
+- Internet connection for initial dependency downloads.
 
-**No separate database installation is required.** The project uses an embedded H2 database.
+**Important:** You do not need to install MySQL separately. DriveEase uses an embedded H2 database.
 
 ### 2. Clone the Repository
 
@@ -255,33 +467,79 @@ Make sure you have installed:
 git clone https://github.com/SHAIKCHINNAJANU/DRIVEEASE.git
 ```
 
-### 3. Open the Project
+### 3. Navigate to Project Folder
 
-Open the cloned project folder in IntelliJ IDEA or your preferred Java IDE.
+```bash
+cd DRIVEEASE
+```
 
-### 4. Run the Application
+### 4. Run Using Windows Script
 
-**Option A – Windows**
+If Maven is not installed, use:
 
 ```powershell
 .\run.cmd
 ```
 
-**Option B – Maven**
+The script downloads Maven locally on the first run and starts the application.
+
+To execute tests:
+
+```powershell
+.\run.cmd test
+```
+
+### 5. Run Using Maven
+
+If Maven is already installed:
 
 ```bash
 mvn spring-boot:run
 ```
 
-### 5. Open in Browser
+### 6. Run Using IntelliJ IDEA
+
+1. Open IntelliJ IDEA.
+2. Select the DriveEase project folder.
+3. Allow Maven to download dependencies.
+4. Open `DriveEaseApplication.java`.
+5. Click the Run button.
+
+### 7. Access the Application
+
+Open your browser:
 
 ```text
 http://localhost:8080
 ```
 
-The application will start, and the initial sample data will be loaded automatically.
+Admin dashboard:
 
-### 6. Run Tests
+```text
+http://localhost:8080/admin.html
+```
+
+H2 database console:
+
+```text
+http://localhost:8080/h2-console
+```
+
+Database JDBC URL:
+
+```text
+jdbc:h2:file:./data/driveease
+```
+
+Username:
+
+```text
+sa
+```
+
+Password: Leave empty.
+
+### 8. Run Tests
 
 ```bash
 mvn test
@@ -289,65 +547,98 @@ mvn test
 
 ---
 
-## 🔑 Demo Login Credentials
+## 🔑 Demo Credentials
 
-| User Type | Username / Email                               | Password |
-| --------- | ---------------------------------------------- | -------- |
-| Customer  | [demo@driveease.in](mailto\:demo@driveease.in) | demo123  |
-| Admin     | admin                                          | admin123 |
+Use the following credentials to explore the application.
 
-Admin Dashboard:
+| Account | Username | Password |
+|---|---|---|
+| Customer | demo@driveease.in | demo123 |
+| Admin | admin | admin123 |
+
+**Admin Dashboard URL:**
 
 ```text
 http://localhost:8080/admin.html
 ```
 
-> These are demonstration credentials for the sample application. Change them before using the application in a real deployment.
+The application automatically loads sample data on its first startup:
+
+- 10 cars.
+- 10 bikes.
+- 8 drivers.
+- 3 customers.
+- Sample bookings.
+
+The database is stored in the `data` folder. Delete that folder when you want to reset the local sample database.
 
 ---
 
-## 💳 Test Payment Details
+## 💳 Payment Testing
 
-DriveEase currently uses a simulated payment gateway.
+DriveEase uses a simulated payment gateway for demonstration purposes.
 
-| Payment Method | Test Details        |
-| -------------- | ------------------- |
-| UPI Success    | yourname\@okhdfc    |
-| UPI Failure    | fail\@upi           |
-| Card Success   | 4111 1111 1111 1111 |
-| Card Failure   | 4000 0000 0000 0002 |
-| Net Banking    | Simulated success   |
-| Wallet         | Simulated success   |
-| Pay at Pickup  | Simulated success   |
+| Payment Method | Successful Test | Failed Test |
+|---|---|---|
+| UPI | `yourname@okhdfc` | `fail@upi` |
+| Card | `4111 1111 1111 1111` | `4000 0000 0000 0002` |
+| Net Banking | Simulated success | — |
+| Wallet | Simulated success | — |
+| Pay at Pickup | Simulated success | — |
 
-For card testing, use any future expiry date and any CVV.
+For successful card testing, use any future expiry date and any CVV.
 
----
-
-## 🔗 Important API Endpoints
-
-| HTTP Method | Endpoint                     | Description                   |
-| ----------- | ---------------------------- | ----------------------------- |
-| GET         | `/api/vehicles`              | Retrieve available vehicles   |
-| POST        | `/api/pricing/quote`         | Calculate rental price        |
-| POST        | `/api/auth/register`         | Register a customer           |
-| POST        | `/api/auth/login`            | User login                    |
-| POST        | `/api/bookings`              | Create a booking              |
-| POST        | `/api/bookings/{ref}/pay`    | Process simulated payment     |
-| POST        | `/api/bookings/{ref}/cancel` | Cancel booking                |
-| POST        | `/api/bookings/{ref}/start`  | Start a trip                  |
-| POST        | `/api/bookings/{ref}/end`    | End a trip                    |
-| GET         | `/api/tracking/{ref}`        | Retrieve tracking information |
-| POST        | `/api/ai/chat`               | Communicate with AI assistant |
-| GET         | `/api/admin/**`              | Admin operations              |
+**No real money is transferred.**
 
 ---
 
-## 🤖 Optional Claude AI Integration
+## 🔗 API Endpoints
 
-DriveEase includes an offline AI assistant by default.
+The backend provides REST APIs for customer operations, vehicle management, pricing, booking, payments, tracking and administration.
 
-For optional Claude AI integration, configure your Anthropic API key as an environment variable.
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/api/vehicles` | Retrieve vehicles and filters |
+| POST | `/api/pricing/quote` | Calculate rental quotation |
+| POST | `/api/auth/register` | Customer registration |
+| POST | `/api/auth/login` | Customer login |
+| POST | `/api/bookings` | Create booking |
+| POST | `/api/bookings/{ref}/pay` | Process payment |
+| POST | `/api/bookings/{ref}/cancel` | Cancel booking |
+| POST | `/api/bookings/{ref}/start` | Start trip |
+| POST | `/api/bookings/{ref}/end` | End trip |
+| POST | `/api/bookings/{ref}/review` | Submit review |
+| POST | `/api/bookings/{ref}/alerts` | Submit emergency alert |
+| GET | `/api/tracking/{ref}` | Retrieve tracking data |
+| GET | `/api/payment-methods` | Retrieve saved payment methods |
+| POST | `/api/payment-methods` | Save payment method |
+| DELETE | `/api/payment-methods` | Remove saved payment method |
+| POST | `/api/ai/chat` | AI assistant |
+| `/api/admin/**` | Admin operations | Requires admin token |
+
+Admin API authentication uses the `X-Admin-Token` header.
+
+---
+
+## 🤖 AI Integration
+
+DriveEase includes an offline intelligent assistant that works without an external AI API key.
+
+### Offline AI
+
+The built-in engine can:
+
+- Understand customer questions.
+- Identify vehicle requirements.
+- Extract budget and rental duration.
+- Recommend vehicles.
+- Calculate rental quotations.
+- Explain rental policies.
+- Understand common Telugu words.
+
+### Optional Claude AI
+
+To enable optional Anthropic Claude integration, configure your API key.
 
 **Windows PowerShell:**
 
@@ -356,46 +647,64 @@ $env:ANTHROPIC_API_KEY="YOUR_API_KEY"
 mvn spring-boot:run
 ```
 
-Never commit your API key to GitHub.
+Never upload your private API key to GitHub.
+
+---
+
+## 🛡️ Security & Reliability
+
+DriveEase incorporates several security and reliability measures:
+
+- PBKDF2-SHA256 password hashing.
+- Token-based customer sessions.
+- Separate admin authentication token.
+- Card validation using the Luhn algorithm.
+- Payment method tokenization and masking.
+- No storage of full card numbers or CVV.
+- Booking availability checks.
+- Prevention of overlapping reservations.
+- Automatic expiration of unpaid reservations.
+- OTP-based pickup verification.
+- Ownership checks for customer booking information.
+- Controlled GPS tracking updates.
 
 ---
 
 ## 📸 Application Screenshots
 
-Screenshots of the application can be added here to showcase the interface.
+Explore the DriveEase interface.
 
-| Home Page               | Vehicle Listings               |
-| ----------------------- | ------------------------------ |
-| Add homepage screenshot | Add vehicle listing screenshot |
+Add screenshots to a `screenshots/` folder in your GitHub repository and use the following layout.
 
-| Booking & Checkout      | Admin Dashboard                |
-| ----------------------- | ------------------------------ |
-| Add checkout screenshot | Add admin dashboard screenshot |
+### 🏠 Home Page
 
-**Tip:** Upload your screenshots to a folder named `screenshots` in the repository and replace the placeholder text with:
+![DriveEase Home Page](screenshots/home.png)
 
-```markdown
-![Home Page](screenshots/home.png)
-```
+### 🚘 Vehicle Listings
 
----
+![Vehicle Listings](screenshots/vehicles.png)
 
-## 🔒 Security & Reliability
+### 📅 Booking & Checkout
 
-- Password hashing using PBKDF2-SHA256.
-- Token-based sessions.
-- Separate admin authentication token.
-- Saved payment information uses tokens and masked details.
-- Full card numbers and CVV are not stored.
-- Booking availability checks prevent overlapping reservations.
-- Trip OTP verification.
-- Emergency alert management.
+![Booking Checkout](screenshots/checkout.png)
+
+### 📍 Live Tracking
+
+![Live GPS Tracking](screenshots/tracking.png)
+
+### 🤖 AI Assistant
+
+![AI Assistant](screenshots/ai-assistant.png)
+
+### 🛠️ Admin Dashboard
+
+![Admin Dashboard](screenshots/admin.png)
 
 ---
 
 ## 🚀 Future Enhancements
 
-The project can be extended with:
+Potential improvements for future versions:
 
 - [ ] Real payment gateway integration using Razorpay.
 - [ ] Spring Security and JWT authentication.
@@ -403,41 +712,52 @@ The project can be extended with:
 - [ ] Real GPS hardware integration.
 - [ ] Driver mobile application.
 - [ ] Driving licence OCR verification.
-- [ ] Advanced AI-based vehicle recommendations.
-- [ ] Customer loyalty and reward system.
+- [ ] AI-based vehicle recommendation model.
 - [ ] Advanced analytics and reporting.
-- [ ] Cloud database integration.
+- [ ] Customer loyalty and rewards.
+- [ ] Cloud database migration.
+- [ ] Automated email notifications.
 
 ---
 
 ## ⚠️ Project Disclaimer
 
-DriveEase is a demonstration project.
+DriveEase is a demonstration and academic development project.
 
-Certain features, including payments, GPS tracking, and emergency notifications, use simulated functionality. Sample vehicle, driver, and customer data are included for demonstration purposes.
+Certain features, including payments, GPS tracking and emergency notifications, use simulated functionality.
 
-The project should undergo additional security, payment, and operational testing before being used as a real-world rental service.
+The application includes sample customer, driver, vehicle and booking information for demonstration purposes.
+
+Real-world deployment requires additional security testing, operational validation, payment gateway integration and infrastructure configuration.
 
 ---
 
 ## 👨‍💻 Developer
 
-**Developed by: Shaik Chinna Janu**
+<div align="center">
 
-Java | Spring Boot | Full-Stack Development | AI Integration
+<img src="https://img.shields.io/badge/DEVELOPED_BY-Shaik_Chinna_Janu-00C853?style=for-the-badge" />
 
-\<div align="center">
+### Shaik Chinna Janu
 
-\<a href="[https://github.com/SHAIKCHINNAJANU](https://github.com/SHAIKCHINNAJANU)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Shaik_Chinna_Janu-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Shaik_Chinna_Janu-181717?style=for-the-badge\&logo=github)" />
-\</a>
+Java Developer | Spring Boot | Full-Stack Development | AI Integration
 
-\<br/>\<br/>
+<a href="https://github.com/SHAIKCHINNAJANU">
+<img src="https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github" />
+</a>
 
-### ⭐ If you like DriveEase, consider giving this repository a star!
+<a href="https://github.com/SHAIKCHINNAJANU/DRIVEEASE">
+<img src="https://img.shields.io/badge/Project-DRIVEEASE-203A43?style=for-the-badge&logo=github" />
+</a>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
+<br/><br/>
 
-**DriveEase – Your Journey, Your Wheels. 🚗**
+### ⭐ If you like this project, don't forget to Star the Repository!
 
-\</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=140&section=footer&animation=fadeIn" width="100%" />
+
+**🚗 DriveEase – Your Journey, Your Wheels.**
+
+*Making every journey smarter, safer and easier.*
+
+</div>
