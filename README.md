@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://driveease-j21p.onrender.com/">
+<a href="https://driveease-pi-henna.vercel.app/">
 <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_DriveEase-00C853?style=for-the-badge" />
 </a>
 <a href="https://github.com/SHAIKCHINNAJANU/DRIVEEASE">
@@ -70,7 +70,7 @@ The platform also provides an AI-powered travel assistant that understands Engli
 
 <div align="center">
 
-<a href="https://driveease-j21p.onrender.com/">
+<a href="https://driveease-pi-henna.vercel.app/">
 <img src="https://img.shields.io/badge/OPEN_DRIVEEASE-Launch_Live_Application-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
