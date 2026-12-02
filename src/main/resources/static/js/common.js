@@ -196,7 +196,7 @@ const DE = (() => {
       header.innerHTML = `
         <div class="container nav">
           <a href="/" class="brand"><span class="logo">🚗</span><span>Drive<b>Ease</b></span></a>
-          <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+          <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
           <nav class="nav-links">
             <a href="/" class="${active === "home" ? "active" : ""}">Home</a>
             <a href="/vehicles.html?type=CAR" class="${active === "cars" ? "active" : ""}">Cars</a>
@@ -208,6 +208,23 @@ const DE = (() => {
                 : `<a href="/auth.html" class="btn accent sm" style="color:var(--navy)">Login / Sign up</a>`}
           </nav>
         </div>`;
+      const toggle = header.querySelector(".nav-toggle");
+      const navLinks = header.querySelector(".nav-links");
+      if (toggle && navLinks) {
+        const setMenu = (open) => {
+          navLinks.classList.toggle("open", open);
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          toggle.textContent = open ? "✕" : "☰";
+        };
+        toggle.addEventListener("click", (e) => {
+          e.stopPropagation();
+          setMenu(!navLinks.classList.contains("open"));
+        });
+        navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+        document.addEventListener("click", (e) => {
+          if (navLinks.classList.contains("open") && !header.contains(e.target)) setMenu(false);
+        });
+      }
       const lo = document.getElementById("logout-link");
       if (lo) lo.addEventListener("click", (e) => { e.preventDefault(); logout(); });
     }
